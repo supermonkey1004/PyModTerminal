@@ -17,4 +17,5 @@ jobs:
         env:
           CODEBERG_TOKEN: ${{ secrets.CODEBERG_TOKEN }}
         run: |
-          git push --mirror https://SuperMonkey1004:${CODEBERG_TOKEN}@codeberg.org/SuperMonkey1004/PyModTerminal.git
+          git push --prune --all https://SuperMonkey1004:${CODEBERG_TOKEN}@codeberg.org/SuperMonkey1004/PyModTerminal.git
+          git push --prune --tags https://SuperMonkey1004:${CODEBERG_TOKEN}@codeberg.org/SuperMonkey1004/PyModTerminal.git
